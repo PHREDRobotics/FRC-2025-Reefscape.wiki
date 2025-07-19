@@ -1,1 +1,1 @@
-Made with 1 hour of sleep by the PHRED software members
+Made with 1 hour of sleep by the PHRED software members :man_technologist:
