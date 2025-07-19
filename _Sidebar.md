@@ -9,3 +9,4 @@
 ### &nbsp;&nbsp;&nbsp;&nbsp;- [4. Commands](https://github.com/PHREDRobotics/FRC-2025-Reefscape/wiki/4.-Commands)
 ### - [PhotonVision](https://github.com/PHREDRobotics/FRC-2025-Reefscape/wiki/Photon-Vision-Programming)
 ### - [Simulation](https://github.com/PHREDRobotics/FRC-2025-Reefscape/wiki/Simulation)
+### - [Path Planner](https://github.com/PHREDRobotics/FRC-2025-Reefscape/wiki/Path-Planner)
