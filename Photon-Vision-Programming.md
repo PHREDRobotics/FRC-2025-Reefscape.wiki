@@ -6,8 +6,15 @@ Connect to this web address to see the webserver:
 ### Console Login Info
 This information is for logging in directly into the Orange Pi PhotonLib:
 ```bash
-Login: pi
-Password: raspberry
+login: pi
+password: raspberry
 ```
+
+All connection to set up the Orange Pi:  
+
+Driver station (DS) port on field radio -> Laptop (ethernet)
+AUX 1 -> Orange Pi (ethernet)
+RIO -> Power (POE)
+USB C power -> Orange Pi
 
 > TODO: DOCUMENT THE ACTUAL FRC CODE
