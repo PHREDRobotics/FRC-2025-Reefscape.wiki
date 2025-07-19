@@ -25,4 +25,6 @@ Courses are great if you want a more in-depth understanding of programming topic
 - Paid
   - https://www.udemy.com/course/java-the-complete-java-developer-course/
 
+## Once you are comfortable programming in java, you can read through the FRC-specific documentation.
+
 ## Please, please, please ask any mentors or team members any questions you have. We are big nerds :nerd_face: and would love to help.
