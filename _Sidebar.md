@@ -5,3 +5,4 @@
 ### - [FRC programming](https://github.com/PHREDRobotics/FRC-2025-Reefscape/wiki/FRC-Programming)
 ### &nbsp;&nbsp;&nbsp;&nbsp;- [1. Basic flow and file structure](https://github.com/PHREDRobotics/FRC-2025-Reefscape/wiki/1.-Basic-flow-and-file-structure)
 ### &nbsp;&nbsp;&nbsp;&nbsp;- [2. The Ship Captain](https://github.com/PHREDRobotics/FRC-2025-Reefscape/wiki/2.-The-Ship-Captain)
+### &nbsp;&nbsp;&nbsp;&nbsp;- [3. Subsystems](https://github.com/PHREDRobotics/FRC-2025-Reefscape/wiki/3.-Subsystems)
