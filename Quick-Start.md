@@ -1,4 +1,4 @@
-# Quick Start (Updated 2025)
+# Quick Start (Updated July 2025)
 
 This page will help you install everything you need to start programming.
 
