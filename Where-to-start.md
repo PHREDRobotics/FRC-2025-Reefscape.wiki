@@ -25,4 +25,4 @@ Courses are great if you want a more in-depth understanding of programming topic
 - Paid
   - https://www.udemy.com/course/java-the-complete-java-developer-course/
 
-## Please, please, please ask any mentors or team members any questions you have. We are big :nerd_face:.
+## Please, please, please ask any mentors or team members any questions you have. We are big :nerd_face: and would love to help.
