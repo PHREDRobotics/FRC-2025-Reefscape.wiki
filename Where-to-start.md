@@ -1,4 +1,3 @@
-# Where to start
 Most FRC teams including ourselves use the Java programming language, a popular choice for many professionals and one you may use if you enter a career in Computer Science.
 If you have never programmed in Java (or any language) before, here are two options that I recommend to learn it. If you have the time, I strongly encourage you to use both methods.
 
