@@ -3,6 +3,7 @@ If you have never programmed in Java (or any language) before, here are two opti
 
 ### 1. ChatGPT
 AI is an invaluable tool in MODERATION. Say it with me, MODERATION. Do NOT rely on it. Numerous times have I encountered errors in its code and information, and that can be detrimental. "Answers ChatGPT gives, true they may not be. Check, you must." - Yoda
+
 With that in mind, AI will excel at tutoring you. Start by asking it to walk you through making Hello World in Java. You can use [OneCompiler](https://onecompiler.com/java) to write the code without the hassle. Just type the code in and hit Run (dont copy paste it- it will help to write the code yourself!)
 After you have created your first hello world program, branch out, get creative! Here are ideas, progressively getting more difficult, to get you started:
 - Magic 8 ball
