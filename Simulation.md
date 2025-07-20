@@ -1,6 +1,7 @@
 # Basic understanding
 We use simulation to test robot features without having to use the actual robot. Currently, the only simulation we have is for the swerve subsystem. It uses a library called [maple sim](https://shenzhen-robotics-alliance.github.io/maple-sim/) to do all the difficult simulation things, and we just call the right stuff.
 
+## Interfaces
 One concept that is useful to know is a java `interface`. This is a type of class that other classes can implement.
 
 I used an `interface` in the simulation for the gyro. We need a real gyro when the robot is running, but a simulation gyro when the robot isn't running. If you make two classes for this, it can turn into a problem in `RobotContainer.java` when you need to specify the gyro type, but you can't easily switch between the sim class and real class. The solution to this is an `interface`. Here's the setup:
