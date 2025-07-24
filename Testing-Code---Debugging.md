@@ -17,7 +17,7 @@ DriverStation.startDataLog(DataLogManager.getLog()); // Optional, logs the drive
 
 Now, in a file with information you want to log:
 
-'''java
+```java
 // Create a new log entry
 DoubleLogEntry myLog;
 
