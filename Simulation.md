@@ -1,6 +1,8 @@
 # Basic understanding
 We use simulation to test robot features without having to use the actual robot. Currently, the only simulation we have is for the swerve subsystem. It uses a library called [maple sim](https://shenzhen-robotics-alliance.github.io/maple-sim/) to do all the difficult simulation things, and we just call the right stuff.
 
+# Abstraction
+
 ## Interfaces
 One concept that is useful to know is a java `interface`. This is a type of class that other classes can implement.
 
@@ -79,3 +81,30 @@ public class AHRSGyroIO implements GyroIO {
 }
 ```
 The implementing classes simply override the functions defined in `GyroIO.java` with their implementation.
+
+## Factories
+Factories sound more complicated than they actually are. All they do is decide which interface implementation to give you. Here's an example of a factory for a gyro:
+
+```java
+package frc.robot.abstraction.factories;
+
+import com.studica.frc.AHRS.NavXComType;
+
+import frc.robot.Robot;
+import frc.robot.abstraction.interfaces.GyroIO;
+import frc.robot.abstraction.real.AHRSGyroIO;
+import frc.robot.abstraction.sim.SimGyroIO;
+
+public class GyroFactory {
+  public static GyroIO create(NavXComType comType) {
+    if (Robot.isReal())
+      return new AHRSGyroIO(comType);
+    else
+      return new SimGyroIO();
+  }
+}
+```
+
+Yeah, that's it. It just checks if the robot is real or not, then returns an implementation based on that.
+
+Also, look at that fancy if statement syntax!
