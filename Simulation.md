@@ -2,6 +2,7 @@
 We use simulation to test robot features without having to use the actual robot. Currently, the only simulation we have is for the swerve subsystem. It uses a library called [maple sim](https://shenzhen-robotics-alliance.github.io/maple-sim/) to do all the difficult simulation things, and we just call the right stuff.
 
 # Abstraction
+Code abstraction in FRC is mainly used in simulation. It lets you seamlessly move between real hardware and simulation in your code.
 
 ## Interfaces
 One concept that is useful to know is a java `interface`. This is a type of class that other classes can implement.
