@@ -24,8 +24,8 @@ USB C power -> Orange Pi
 
 Red LED = Board has power.
 
-Other LED = Kernel is starting/running.
+Cyan LED = Kernel is starting/running.
 
-If the other LED isn't on but the red LED is, the orange pi may not have enough power to start the kernel.
+If the Cyan LED isn't on but the red LED is, the orange pi may not have enough power to start the kernel.
 
 > TODO: DOCUMENT THE ACTUAL FRC CODE
