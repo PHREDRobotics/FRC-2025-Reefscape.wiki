@@ -20,4 +20,12 @@ RIO -> Power (POE)
 
 USB C power -> Orange Pi
 
+### LED Light Status
+
+Red LED = Board has power.
+
+Other LED = Kernel is starting/running.
+
+If the other LED isn't on but the red LED is, the orange pi may not have enough power to start the kernel.
+
 > TODO: DOCUMENT THE ACTUAL FRC CODE
