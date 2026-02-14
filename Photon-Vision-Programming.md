@@ -13,8 +13,11 @@ password: raspberry
 ### All connection to set up the Orange Pi:  
 
 Driver station (DS) port on field radio -> Laptop (ethernet)
+
 AUX 1 -> Orange Pi (ethernet)
+
 RIO -> Power (POE)
+
 USB C power -> Orange Pi
 
 > TODO: DOCUMENT THE ACTUAL FRC CODE
